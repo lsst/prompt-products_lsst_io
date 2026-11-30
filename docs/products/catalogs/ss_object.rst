@@ -9,7 +9,7 @@ SS object
    Prompt catalogs are not yet available.
 
 
-Derived parameters for moving (Solar System) objects accepted by the Minor Planet Center (MPC).
+Per-object properties of the Solar System objects with Rubin observations accepted by the Minor Planet Center (MPC).
 
 Schema: `PPDB SSObject table <https://sdm-schemas.lsst.io/ppdb.html#SSObject>`_
 
