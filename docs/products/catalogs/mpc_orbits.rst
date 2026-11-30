@@ -36,7 +36,7 @@ The MPC is responsible for the identification, designation, and orbit computatio
 All solar system objects discovered by Rubin Observatory are reported to the `Minor Planet Center <https://minorplanetcenter.net/>`_ (MPC).
 The MPC has assigned `"observatory code" <https://minorplanetcenter.net/iau/lists/ObsCodesF.html>`_ ``X05`` to the Rubin Observatory.
 
-The PPDB ``mpc_orbits`` table is a daily copy of the `MPC PostgreSQL orbit table <https://data.minorplanetcenter.net/mpcops/documentation/replicated-tables-schema/>`_.
+The ``mpc_orbits`` table is a daily copy of the `MPC PostgreSQL orbit table <https://data.minorplanetcenter.net/mpcops/documentation/replicated-tables-schema/>`_.
 It contains the orbital elements, photometric parameters, fit metadata, and uncertainties for all known Solar System objects. The MPC computes these from the observations of all observatories, not only Rubin's.
 
 The ``mpc_orbits`` table includes the following key columns:

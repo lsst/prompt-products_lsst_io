@@ -36,7 +36,7 @@ The MPC is responsible for the identification, designation, and orbit computatio
 All solar system objects discovered by Rubin Observatory with LSSTCam are reported to the `Minor Planet Center <https://minorplanetcenter.net/>`_ (MPC).
 The MPC has assigned `"observatory code" <https://minorplanetcenter.net/iau/lists/ObsCodesF.html>`_ ``X05`` to the Rubin Observatory.
 
-The PPDB ``current_identifications`` table is a daily copy of the `Minor Planet Center PostgreSQL database <https://data.minorplanetcenter.net/mpcops/documentation/replicated-tables-schema/>`_.
+The ``current_identifications`` table is a daily copy of the `Minor Planet Center PostgreSQL database <https://data.minorplanetcenter.net/mpcops/documentation/replicated-tables-schema/>`_.
 It maps primary and secondary provisional designations that refer to the same physical object and includes both self-mappings and mappings among aliases.
 The table can be used to translate an alternate or older designation into the primary designation used by the Rubin Solar System tables.
 
@@ -49,7 +49,7 @@ The columns keep the MPC's definitions; see  the `MPC replicated-tables schema <
 Processing
 ----------
 
-The current identifications catalog is the result of :doc:`/processing/moving/index`.
+The current identifications catalog is a daily copy of the MPC's catalog; it is used by the :doc:`/processing/moving/index` but not modified.
 
 Tutorials
 ---------
