@@ -36,7 +36,7 @@ A "Solar System object" is a moving object for which one or more signal-to-noise
 
 The ``SSObject`` table includes:
 
-- ``ssObjectId`` and the unpacked primary provisional ``designation`` (note that the ``ssObjectId`` changes if the MPC changes the object’s primary ``designation`` (see :doc:`/processing/moving/index`)),
+- ``ssObjectId`` and the unpacked primary provisional ``designation`` (note that the ``ssObjectId`` changes if the MPC changes the object's primary ``designation``; see :doc:`/processing/moving/index`),
 - total and per-band observation counts, the first observation epoch, and the observing arc,
 - per-band  phase-curve fits (see below) and phase-angle ranges,
 - extendedness summaries (``extendednessMin``, ``extendednessMedian``, ``extendednessMax``),
