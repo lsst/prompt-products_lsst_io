@@ -36,21 +36,21 @@ The MPC is responsible for the identification, designation, and orbit computatio
 All solar system objects discovered by Rubin Observatory with LSSTCam are reported to the `Minor Planet Center <https://minorplanetcenter.net/>`_ (MPC).
 The MPC has assigned `"observatory code" <https://minorplanetcenter.net/iau/lists/ObsCodesF.html>`_ ``X05`` to the Rubin Observatory.
 
-The PPDB ``numbered_identifications`` table is a daily auxiliary snapshot adopted from the `Minor Planet Center PostgreSQL database <https://data.minorplanetcenter.net/mpcops/documentation/replicated-tables-schema/>`_.
-It connects an object's permanent number to its primary provisional designation and includes IAU designations, names, discovery credits, and publication references where available.
-The upstream definitions and field semantics are documented in the `MPC replicated-tables schema <https://docs.minorplanetcenter.net/mpc-ops-docs/data-and-services/replicated-tables-schema/>`_.
+The ``numbered_identifications`` table is a daily copy of the `Minor Planet Center PostgreSQL database <https://data.minorplanetcenter.net/mpcops/documentation/replicated-tables-schema/>`_ table of numbered objects.
+It connects an object's permanent number to its primary provisional designation; the ``iau_designation``, ``iau_name``, ``naming_credit`` columns are present, but are not currently populated in the MPC's replicated table.
+This table is useful for translating between permanent numbers and the provisional designations used by the Rubin Solar System tables.
 
-This table is useful for translating between permanent numbers and the provisional designations used by the Rubin-derived Solar System tables.
+The columns keep the MPC's definitions; see  the `MPC replicated-tables schema <https://docs.minorplanetcenter.net/mpc-ops-docs/data-and-services/replicated-tables-schema/>`_.
 
-The ``numbered_identifications`` table can be joined to the :doc:`mpc_orbits <mpc_orbits>` table on the ``packed_primary_provisional_designation`` to obtain Minor Planet Center (MPC)-derived orbital parameters.
+**Joins:** The ``numbered_identifications`` table can be joined to the :doc:`mpc_orbits <mpc_orbits>` table to obtain Minor Planet Center (MPC)-derived orbital parameters (using the identical ``designation`` or ``unpacked_primary_provisional_designation``), to the :doc:`SSObject <ss_object>` table to obtain Rubin-derived object-level photometry and summary properties (using the ``ssObjectId`` or ``designation``), to the :doc:`SSObservation <ss_observation>` table to obtain MPC-submitted observations (using the ``ssObjectId`` or ``designation``), and to the :doc:`NearbySSO <nearby_sso>` tables to retrieve the nearest predicted known Solar System object per ``DiaSource`` (using ``ssObjectId`` or ``designation``).
 
-The PPDB contains all alerts from roughly September 2025 onwards as well as the accumulated Solar System tables. The ``numbered_identifications`` catalog is ingested daily from the MPC and includes moving object observations Rubin submits to and are accepted by the MPC as well as discoveries and detections by other contemporaneous programs made during the past 24 hours.
+**Updates:** The ``numbered_identifications`` catalog is ingested daily from the MPC and reflects the MPC's current moving object numbering.
 
 
 Processing
 ----------
 
-The numbered identifications catalog is the result of :doc:`/processing/moving/index`.
+The numbered identifications catalog is a daily copy of the MPC's catalog; it is used by the :doc:`/processing/moving/index` but not modified.
 
 Tutorials
 ---------
