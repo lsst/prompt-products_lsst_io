@@ -78,8 +78,18 @@ The PPDB's ``DiaSource`` table holds the alerts from 2025 October 24 onwards.
    * - :doc:`numbered_identifications </products/catalogs/numbered_identifications>`
      - The MPC's mapping between permanent numbers and primary provisional designations.
 
-**Join Keys:** The ``SSObject``, ``SSObservation``, and ``NearbySSO`` catalogs can be joined using the ``ssObjectId`` or ``designation``. These three tables can also be joined to the ``mpc_orbits`` catalog using the ``designation`` alone. The ``DiaSource`` and ``DiaForcedSource`` catalogs can be joined with the ``NearbySSO`` table using the ``diaSourceId``. **NOTE:** The ``SSObservation`` table contains the ``DiaSource``- or ``Source``-like columns for the difference image detection or direct image detection from which the Rubin observation was submitted to the MPC and is independent of the PPDB ``DiaSource`` table; there should thus never be a need to join the ``SSObservation`` and ``DiaSource`` tables (see :doc:`SSObservation </products/catalogs/ss_observation>`).
+**Join keys:**
 
-To retrieve confirmed observations of Solar System objects that Rubin has submitted to and been accepted by the Minor Planet Center (MPC), use the ``SSObservation`` table. For orbit information, use the ``mpc_orbits`` table, and for per-object properties, such as per-band absolute magnitudes, use the ``SSObject`` table. These three tables can be joined using the Solar System object ``ssObjectid`` or ``designation`` (or ``designation only for the ``mpc_orbits`` table). To explore how many objects have been positionally matched to ``DiaSources`` within a given radius, query ``NearbySSO`` or to search for non-detections of known Solar System objects, query ``NearbySSO`` where ``diaSourceId`` = NULL.
+- The ``SSObject``, ``SSObservation``, and ``NearbySSO`` catalogs can be joined using the ``ssObjectId`` or ``designation``.
+- The three above tables can also be joined to the ``mpc_orbits`` catalog using the ``designation`` alone.
+- The ``DiaSource`` catalog can be joined with the ``NearbySSO`` table using the ``diaSourceId``.
+- **NOTE:** The ``SSObservation`` table contains the ``DiaSource``- or ``Source``-like columns for the difference image detection or direct image detection from which the Rubin observation was submitted to the MPC and is independent of the PPDB ``DiaSource`` table; there should thus never be a need to join the ``SSObservation`` and ``DiaSource`` tables (see :doc:`SSObservation </products/catalogs/ss_observation>`).
+
+**Table uses:**
+
+- To retrieve confirmed observations of Solar System objects that Rubin has submitted to and been accepted by the Minor Planet Center (MPC), use the ``SSObservation`` table.
+- For orbit information, use the ``mpc_orbits`` table.
+- For per-object properties, such as per-band absolute magnitudes, use the ``SSObject`` table.
+- To explore how many objects have been positionally matched to ``DiaSources`` within a given radius, query ``NearbySSO`` or to search for non-detections of known Solar System objects, query ``NearbySSO`` where ``diaSourceId`` = NULL.
 
 The three MPC tables MPC's definitions; see the `MPC replicated-tables schema <https://docs.minorplanetcenter.net/mpc-ops-docs/data-and-services/replicated-tables-schema/>`_.

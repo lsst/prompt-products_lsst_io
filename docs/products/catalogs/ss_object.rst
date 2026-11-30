@@ -30,7 +30,7 @@ TAP
 Description
 ===========
 
-A "Solar System object" is a moving object for which one or more signal-to-noise ratio (SNR) >=5 difference image detections (``DIASources``) or direct image detections (``Sources``) have been linked together either as an association to a previously known small body or as a new discovery and has been accepted by the Minor Planet Center (MPC).
+A "Solar System object" is a moving object for which one or more signal-to-noise ratio (SNR) >=5 difference image detections (``DiaSources``) or direct image detections (``Sources``) have been linked together either as an association to a previously known small body or as a new discovery and has been accepted by the Minor Planet Center (MPC).
 
 ``SSObject`` has one row per Solar System object with at least one Rubin observation accepted by the Minor Planet Center (MPC), whether Rubin discovered the object or observed a known one. Its values are computed from those observations (the object’s ``SSObservation`` rows) and from the object’s MPC orbit (in the ``mpc_orbits`` table).
 
@@ -56,9 +56,13 @@ This happens when
 Before using a fit, check ``{band}_slope_fit_failed``, compare ``{band}_nObsUsed`` and ``{band}_nObs``, and inspect the phase-angle coverage (``{band}_phaseAngleMin``, ``{band}_phaseAngleMax``) and fit statistics (``{band}_Chi2``). Treat sparsely sampled fits, and cross-band colors derived from them, with care.
 
 
-**Joins:** The ``SSObject`` table can be joined to the :doc:`SSObservation <ss_observation>` table to obtain MPC-submitted observations (using the ``ssObjectId`` or ``designation``), to the :doc:`NearbySSO <nearby_sso>` tables to retrieve the nearest predicted known Solar System object per ``DiaSource`` (using ``ssObjectId`` or ``designation``), and to the :doc:`mpc_orbits <mpc_orbits>` table for the orbit (using the ``designation`` only).
+**Joins:** The ``SSObject`` table can be joined to:
 
-**Updates:** The PPDB contains all alerts from roughly September 2025 onwards as well as the accumulated Solar System tables. The ``SSObject`` catalog is rebuilt daily from the moving object observations Rubin submits to and are accepted by the MPC (i.e., ``SSObservation``).
+- the :doc:`SSObservation <ss_observation>` table to obtain MPC-submitted observations (using the ``ssObjectId`` or ``designation``),
+- the :doc:`NearbySSO <nearby_sso>` tables to retrieve the nearest predicted known Solar System object per ``DiaSource`` (using ``ssObjectId`` or ``designation``), and
+- the :doc:`mpc_orbits <mpc_orbits>` table for the orbit (using the ``designation`` only).
+
+**Updates:** The PPDB contains all alerts from 24 October 2025 onwards as well as the accumulated Solar System tables. The ``SSObject`` catalog is rebuilt daily from the moving object observations Rubin submits to and are accepted by the MPC (i.e., ``SSObservation``).
 
 Processing
 ----------
