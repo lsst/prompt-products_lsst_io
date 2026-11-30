@@ -42,7 +42,11 @@ This table is useful for translating between permanent numbers and the provision
 
 The columns keep the MPC's definitions; see  the `MPC replicated-tables schema <https://docs.minorplanetcenter.net/mpc-ops-docs/data-and-services/replicated-tables-schema/>`_.
 
-**Joins:** The ``numbered_identifications`` table can be joined to the :doc:`mpc_orbits <mpc_orbits>` table to obtain Minor Planet Center (MPC)-derived orbital parameters (using the identical ``designation`` or ``unpacked_primary_provisional_designation``), to the :doc:`SSObject <ss_object>` table to obtain Rubin-derived object-level photometry and summary properties (using the ``ssObjectId`` or ``designation``), to the :doc:`SSObservation <ss_observation>` table to obtain MPC-submitted observations (using the ``ssObjectId`` or ``designation``), and to the :doc:`NearbySSO <nearby_sso>` tables to retrieve the nearest predicted known Solar System object per ``DiaSource`` (using ``ssObjectId`` or ``designation``).
+**Joins:** The ``numbered_identifications`` table can be joined to:
+- the :doc:`mpc_orbits <mpc_orbits>` table to obtain Minor Planet Center (MPC)-derived orbital parameters (using the identical ``designation`` or ``unpacked_primary_provisional_designation``),
+- the :doc:`SSObject <ss_object>` table to obtain Rubin-derived object-level photometry and summary properties (using the ``ssObjectId`` or ``designation``),
+- the :doc:`SSObservation <ss_observation>` table to obtain MPC-submitted observations (using the ``ssObjectId`` or ``designation``), and
+- the :doc:`NearbySSO <nearby_sso>` tables to retrieve the nearest predicted known Solar System object per ``DiaSource`` (using ``ssObjectId`` or ``designation``).
 
 **Updates:** The ``numbered_identifications`` catalog is ingested daily from the MPC and reflects the MPC's current moving object numbering.
 
