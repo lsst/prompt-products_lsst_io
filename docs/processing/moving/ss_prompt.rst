@@ -25,15 +25,15 @@ During nightly observing:
 
 During the day following nightly observing:
 
-2. All ``DiaSources`` detected on the previous night that have not been matched at a high confidence level (SNR>=5) to a known Object, ``DiaObject``, ``SSObject``, or an artifact, are analyzed by the HelioLinC3D moving object linking algorithm for potential pairs that form tracklets (consisting of detections in three pairs of images for a given visit within 15 days) that are consistent with being on the same Keplerian orbit around the Sun. For more information on this algorithm, see :doc:`/processing/moving/ss_linking`.
+2. All SNR>=5 ``DiaSources`` detected on the previous night that have not been matched at a high confidence level to a known ``DiaObject``, ``SSObject``, or an artifact, are analyzed by the HelioLinC3D moving object linking algorithm for potential pairs that form tracklets (consisting of detections in three pairs of images for a given visit within 15 days) that are consistent with being on the same Keplerian orbit around the Sun. For more information on this algorithm, see :doc:`/processing/moving/ss_linking`.
 
-3. Measurements of known objects and new discoveries are submitted to the Minor Planet Center (MPC) using the standard data-exchange protocols (e.g., the ADES format). The measurements of all ``DiaSources`` detected on the previous night that have been matched at a high level of confidence (SNR>=5) to a known ``SSObject`` are also submitted to the MPC.
+3. Measurements of known objects and new discoveries are submitted to the Minor Planet Center (MPC) using the standard data-exchange protocols (e.g., the ADES format). The measurements of all SNR>=5 ``DiaSources`` detected on the previous night that have been matched at a high level of confidence to a known ``SSObject`` are also submitted to the MPC.
 
 During the day before the coming night’s observing:
 
 4. The most up-to-date ``mpc_orbits``, ``current_identifications``, and ``numbered_identifications`` catalogs are downloaded from the Minor Planet Center (MPC) and ingested into the Prompt Products database to obtain all previously submitted LSST discoveries and detections as well as discoveries and detections by other contemporaneous programs made during the past 24 hours.
 
-5. The daily data product catalogs (PPDB) are updated to include the new Solar System object discoveries from the MPC. The ``SSObservation`` catalog is updated with all observations submitted to and accepted by the MPC for all corresponding ``SSObjects``, independent of the PPDB ``DiaSource`` table. The ``NearbySSO`` catalog is updated with the nearest predicted known Solar System object for each ``DiaSource``; the ``NearbySSO`` catalog also includes the nearest objects predicted to land on a detector (or within 30" of one) but match no ``DiaSource`` (with ``DiaSourceId`` = NULL). In addition, the physical properties (e.g., absolute magnitudes, predicted apparent magnitudes, extendedness estimates, and light curve characteristics), as defined by the orbit catalog of all known ``SSObjects``, including new discoveries ingested from the MPC, are recomputed. Updated data are entered into the relevant tables.
+5. The daily data product catalogs (PPDB) are updated to include the new Solar System object discoveries, updated orbits, and observations processed by the MPC. The ``SSObservation`` catalog is updated with all observations submitted to and accepted by the MPC for all corresponding ``SSObjects``, independent of the PPDB ``DiaSource`` table. The ``NearbySSO`` catalog is updated with the nearest predicted known Solar System object for each ``DiaSource``; the ``NearbySSO`` catalog also includes the nearest objects predicted to land on a detector (or within 30" of one) but match no ``DiaSource`` (with ``DiaSourceId`` = NULL). In addition, the physical properties (e.g., absolute magnitudes, predicted apparent magnitudes, extendedness estimates, and light curve characteristics), as defined by the orbit catalog of all known ``SSObjects``, including new discoveries ingested from the MPC, are recomputed. Updated data are entered into the relevant tables.
 
 6. The Solar System daily data products (``SSObject``, ``SSObservation``, ``NearbySSO``, ``mpc_orbits``, ``current_identifications``, and ``numbered_identifications`` tables) are released.
 
@@ -46,12 +46,12 @@ Production of Solar System PPDB tables
 
 The above infographic illustrates the process by which the Solar System PPDB tables are produced (see step 5 above).
 
-The LSST Camera raw images are input the prompt processing pipeline to perform difference imaging and generate alerts.
+The LSST Camera raw images are input to the prompt processing pipeline to perform difference imaging and generate alerts.
 
 The alerts are kept in the Alert Production Database (APDB; schema: `<https://sdm-schemas.lsst.io/apdb.html>`_).
 See the :doc:`/processing/association/index` page for more information on the association of known Solar System Objects (SSOs) during nighttime observations.
 
-The Prompt Products Database (PPDB) contains the same data (and more) as the APDB accumulated and queryable. This includes the ``DiaSource``, ``DiaObject``, ``DiaForcedSource``, and Solar System tables.
+The Prompt Products Database (PPDB) contains the same data (and more) as the accumulated APDB and is queryable through the Rubin Science Platform. This includes the ``DiaSource``, ``DiaObject``, ``DiaForcedSource``, and Solar System tables.
 
 The ``DiaSource`` catalog from the PPDB is ingested into the ssp-tools build along with the shutter timing information, visit table, and MPC tables.
 ``ssp-tools`` then matches each MPC-accepted Rubin observation to its ``DiaSource`` measurement, computes ephemerides for all known Solar System objects using the ASSIST integrator, and performs internal checks.
