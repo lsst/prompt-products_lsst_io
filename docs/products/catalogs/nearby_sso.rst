@@ -36,7 +36,7 @@ The ``NearbySSO`` table has two kinds or rows:
 - **Matched predictions** (``diaSourceId`` set): for each ``DiaSource``, one row per nearest predicted known Solar System object predicted within 5 arcseconds (15 arcseconds for comets and interstellar objects), and
 - **Unmatched predictions** (``diaSourceId`` NULL): known objects predicted to fall on a detector of the visit, or within 30 arcseconds of one, that matched no ``DiaSource``. Use these to find non-detections.
 
-To explore how many objects have been positionally matched to ``DiaSource`` detections within a given radius, query ``NearbySSO`` or to search for non-detections of known Solar System objects in prompt processing, query ``NearbySSO`` where ``diaSourceId`` = NULL).
+To explore how many objects have been positionally matched to ``DiaSource`` detections within a given radius, query ``NearbySSO`` or to search for non-detections of known Solar System objects, query ``NearbySSO`` where ``diaSourceId`` = NULL.
 
 Predictions are computed from the MPC orbits (``mpc_orbits``). Only objects whose predicted position is known to better than 10 arcseconds (1-sigma) are included.
 
