@@ -48,7 +48,7 @@ The other columns keep the MPC's definitions; see the `MPC replicated-tables sch
 
 **Joins:** The ``mpc_orbits`` table can be joined to the :doc:`SSObject <ss_object>` table to obtain Rubin-derived object-level photometry and summary properties (using the ``ssObjectId`` or ``designation``), to the :doc:`SSObservation <ss_observation>` table to obtain MPC-submitted observations (using the ``ssObjectId`` or ``designation``), and to the :doc:`NearbySSO <nearby_sso>` tables to retrieve the nearest predicted known Solar System object per ``DiaSource`` (using ``ssObjectId`` or ``designation``).
 
-**Updates:** The PPDB contains all alerts from roughly September 2025 onwards as well as the accumulated Solar System tables. The ``mpc_orbits`` catalog is ingested daily from the MPC and includes moving object orbits for observations Rubin submits to and are accepted by the MPC as well as discoveries and detections by other contemporaneous programs made during the past 24 hours.
+**Updates:** The ``mpc_orbits`` catalog is ingested daily from the MPC and includes moving object orbits for observations Rubin submits to and are accepted by the MPC as well as discoveries and detections by other contemporaneous programs made during the past 24 hours.
 
 
 Processing
