@@ -30,7 +30,7 @@ TAP
 Description
 ===========
 
-A "Solar System object" is a moving object for which one or more signal-to-noise (SNR) ratio >5 difference image detections (``DIASources``) or direct image detections (``Sources``) have been linked together either as an association to a previously known small body or as a new discovery and has been accepted by the Minor Planet Center (MPC).
+A "Solar System object" is a moving object for which one or more signal-to-noise ratio (SNR) >=5 difference image detections (``DIASources``) or direct image detections (``Sources``) have been linked together either as an association to a previously known small body or as a new discovery and has been accepted by the Minor Planet Center (MPC).
 
 ``SSObject`` has one row per Solar System object with at least one Rubin observation accepted by the Minor Planet Center (MPC), whether Rubin discovered the object or observed a known one. Its values are computed from those observations (the object’s ``SSObservation`` rows) and from the object’s MPC orbit (in the ``mpc_orbits`` table).
 
