@@ -119,7 +119,7 @@ This use-case assumes the user knows the general coordinates of an object and is
 
 **2.1. Perform new ADQL query.**
 
-Using an ADQL table JOIN allows the user to locate diaObjects and retrieve light curves in one step.
+Using an ADQL table JOIN allows the user to locate diaObjects and retrieve light curves for multiple objects in one step.
 As a precaution, this technique should only be used with limited spatial constraints, temporal constraints, and quality cuts.
 Otherwise, the results will be overwhelmed with entries of only one or two variable objects with many diaForcedSource measurements.
 For this example query, the spatial query is small and centered on the known supernova from part 1 of this tutorial and the number of diaSources is set to greater than 50.
@@ -131,7 +131,7 @@ Return to the “Prompt Catalogs” tab (Figure 7), select “Edit ADQL” in th
    SELECT dobj.diaObjectId, dobj.ra, dobj.dec, dobj.nDiaSources, dfs.diaForcedSourceId, dfs.psfFlux, dfs.psfFluxErr, dfs.midpointMjdTai, dfs.band
    FROM ppdb.DiaObject as dobj
    JOIN ppdb.DiaForcedSource as dfs ON dobj.diaObjectId = dfs.diaObjectId
-   WHERE CONTAINS(POINT('ICRS', dobj.ra, dobj.dec),CIRCLE('ICRS', 151.5926167, 1.1583849, 0.2))=1
+   WHERE CONTAINS(POINT('ICRS', dobj.ra, dobj.dec),CIRCLE('ICRS', 151.59, 1.15, 0.2))=1
    AND dobj.nDiaSources > 50
    AND dfs.midpointMjdTai BETWEEN 61000 AND 61300
 
@@ -143,8 +143,7 @@ Return to the “Prompt Catalogs” tab (Figure 7), select “Edit ADQL” in th
 
 **2.2. Review results.**
 
-The previous ADQL query retrieves 7 diaObjects within 0.2 degrees from the known supernova.
-To limit the results further, the query contains a temporal restriction and finds objects with greater than 50 forced source measurements.
+The ADQL query retrieves 7 diaObjects within 0.2 degrees from the general location of the supernova.
 
 .. figure:: images/portal-101-3-8.png
     :name: portal-101-3-8
