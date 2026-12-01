@@ -24,7 +24,7 @@ Rubin staff will respond to all questions posted there.
 
 **1. Log into the RSP and enter the Portal Aspect.**
 
-In a web browser go to `data.lsst.cloud <https://data.lsst.cloud/>`_, log in and click on the "Portal" panel.
+In a web browser, go to `data.lsst.cloud <https://data.lsst.cloud/>`_, log in and click on the "Portal" panel.
 
 .. figure:: images/portal-101-2-1.png
     :name: portal-101-2-1
