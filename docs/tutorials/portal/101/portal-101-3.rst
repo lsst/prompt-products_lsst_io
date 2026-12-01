@@ -41,7 +41,7 @@ Select the "Prompt Catalogs” tab (Figure 1).
 
     Figure 1: Select “Prompt Catalogs” tab.
 
-**1.2. Use “Edit ADQL” to retrieve light curve.**
+**1.2. Use ADQL to retrieve light curve.**
 
 Click on "Edit ADQL" at upper right shown in Figure 1.
 Enter the following ADQL statement and click "Search" at lower left (Figure 2).
