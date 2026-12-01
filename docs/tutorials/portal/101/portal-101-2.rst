@@ -46,7 +46,7 @@ Click on the “Prompt Catalogs” tab at the top (Figure 2).
 **3. Find additional information.**
 
 In the "Prompt Catalogs" tab (Figure 2) use the mouse to hover over the components of the UI or click on the question marks to see pop-up explanations of the functionality.
-Hover mouse within a description box to reveal three dots on the right side of the cell.
+Hover mouse within a description box of the table to reveal three dots on the right side of the cell.
 Click the three dots and select “View full text” to view the full description (Figure 3).
 
 .. figure:: images/portal-101-2-3.png
@@ -72,7 +72,7 @@ Additional tables can be explored by using the drop-down arrow on the right.
 
 **4.2 Enter constraints.**
 
-Under the Enter Constraints section, enter “151.5925, 1.1583” into the Spatial “Coordinates or Object Name” field.
+In the Enter Constraints section, enter “151.5925, 1.1583” into the Spatial “Coordinates or Object Name” field.
 Change the radius from 10 arcseconds to 100 arcseconds. Click “Search” in the lower left corner.
 
 
