@@ -124,7 +124,7 @@ As a precaution, this technique should only be used with limited spatial constra
 Otherwise, the results will be overwhelmed with entries of only one or two variable objects with many diaForcedSource measurements.
 For this example query, the spatial query is small and centered on the known supernova from part 1 of this tutorial and the number of diaSources is set to greater than 50.
 
-Return to the “Prompt Catalogs” tab (Figure 7), select “Edit ADQL” in the upper right corner, enter the following ADQL query into the query box, and then click “Search” at the lower left corner. 
+Return to the “Prompt Catalogs” tab (Figure 7), select “Edit ADQL” in the upper right corner, enter the following ADQL query into the query box, and then click “Search” at the lower left corner.
 
 .. code-block:: SQL
 
