@@ -154,7 +154,7 @@ The ADQL query retrieves 7 diaObjects within 0.2 degrees from the general locati
 **2.2. Plot Light curves for all objects retrieved.**
 
 Click on the gear icon in the “Active Chart” section and select ``midpointMjdTai`` for the X: axis and ``psfFlux`` for the Y: axis (see Figure 5),
-and then click apply to retrieve the light curve for all 7 objects.
+and then click apply to retrieve the light curve for all 7 objects. The next step will demonstrate how to obtain the light curve for one object.
 
 .. figure:: images/portal-101-3-9.png
     :name: portal-101-3-9
