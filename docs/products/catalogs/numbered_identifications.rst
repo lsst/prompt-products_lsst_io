@@ -4,11 +4,6 @@
 Numbered identifications
 ########################
 
-.. important::
-
-   Prompt catalogs are not yet available.
-
-
 The numbered identifications catalog produced by the `Minor Planet Center <https://minorplanetcenter.net/>`_ (MPC).
 
 * Schema: `PPDB Numbered identifications table <https://sdm-schemas.lsst.io/ppdb.html#numbered_identifications>`_

@@ -4,11 +4,6 @@
 Nearby SSO
 ##########
 
-.. important::
-
-   Prompt catalogs are not yet available.
-
-
 Known Solar System objects predicted near each ``DiaSource``, and predictions that matched no ``DiaSource``.
 
 * Schema: `PPDB NearbySSO table <https://sdm-schemas.lsst.io/ppdb.html#NearbySSO>`_

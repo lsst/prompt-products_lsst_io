@@ -4,11 +4,6 @@
 DIA object
 ##########
 
-.. important::
-
-   Prompt catalogs are not yet available.
-
-
 Derived properties for transient and variable objects detected in difference images.
 
 Schema: `PPDB DiaObject table <https://sdm-schemas.lsst.io/ppdb.html#DiaObject>`_

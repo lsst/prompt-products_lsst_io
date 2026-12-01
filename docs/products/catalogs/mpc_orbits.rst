@@ -4,11 +4,6 @@
 MPC orbits
 ##########
 
-.. important::
-
-   Prompt catalogs are not yet available.
-
-
 The orbit catalog produced by the `Minor Planet Center <https://minorplanetcenter.net/>`_ (MPC).
 
 * Schema: `PPDB MPC orbits table <https://sdm-schemas.lsst.io/ppdb.html#mpc_orbits>`_
