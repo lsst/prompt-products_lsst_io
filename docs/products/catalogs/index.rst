@@ -57,7 +57,7 @@ Observational metadata for visits and detectors.
     :titlesonly:
     :glob:
 
-    detector_visit_table
+    visit_table
 
 
 Visit image source
