@@ -1,8 +1,8 @@
 .. _catalogs-source:
 
-##################
-Visit image source
-##################
+################################
+Visit image source (coming soon)
+################################
 
 .. important::
 

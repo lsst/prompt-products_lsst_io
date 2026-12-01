@@ -4,11 +4,6 @@
 DIA source
 ##########
 
-.. important::
-
-   Prompt catalogs are not yet available.
-
-
 Measurements for sources detected in difference images.
 
 Schema: `PPDB DiaSource table <https://sdm-schemas.lsst.io/ppdb.html#DiaSource>`_

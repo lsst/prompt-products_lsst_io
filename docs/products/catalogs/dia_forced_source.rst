@@ -4,11 +4,6 @@
 DIA forced source
 #################
 
-.. important::
-
-   Prompt catalogs are not yet available.
-
-
 Forced measurements in visit and difference images, at the coordinates of all DIA objects.
 
 Schema: `PPDB DiaForcedSource table <https://sdm-schemas.lsst.io/ppdb.html#DiaForcedSource>`_

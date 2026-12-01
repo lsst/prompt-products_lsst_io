@@ -59,5 +59,6 @@ DIA forced photometry
 
 In general, "forced" photometry means a measurement made at a fixed coordinate in an image, regardless of whether an above-threshold region was detected in that particular image.
 
-Forced PSF photometry measurements are made on all visit and difference images at the locations of DIA objects.
+Forced PSF photometry measurements are made on all visit and difference images at the locations of all DIA objects with at least 2 detections.
+Forced photometry was not implemented prior to April 4 2026.
 The results are stored in the ``DiaForcedSource`` catalog and included in alerts.

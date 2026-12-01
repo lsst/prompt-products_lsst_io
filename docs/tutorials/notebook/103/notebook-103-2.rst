@@ -1,7 +1,8 @@
 .. _notebook-103-2:
 
-#########################################
-103.2. Advanced TAP queries (Coming soon)
-#########################################
+###########################
+103.2. Advanced TAP queries
+###########################
 
-Coming soon.
+.. raw:: html
+    :file: 103_2_Advanced_queries.html

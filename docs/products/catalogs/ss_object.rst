@@ -4,11 +4,6 @@
 SS object
 #########
 
-.. important::
-
-   Prompt catalogs are not yet available.
-
-
 Per-object properties of the Solar System objects with Rubin observations accepted by the Minor Planet Center (MPC).
 
 Schema: `PPDB SSObject table <https://sdm-schemas.lsst.io/ppdb.html#SSObject>`_

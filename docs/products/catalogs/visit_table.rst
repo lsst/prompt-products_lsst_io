@@ -1,29 +1,29 @@
-.. _catalogs-detector-visit-table:
+.. _visit-table:
 
-###############################################
-Detector visit processing summary (coming soon)
-###############################################
+############################
+Visit metadata (coming soon)
+############################
 
 .. important::
 
-   Prompt catalogs are not yet available.
+   The visit metadata catalog is not yet available.
 
 
-Observation metadata for individual detectors (e.g., date, time, band, PSF, zeropoint).
+Observation metadata for individual visits and detectors (e.g., date, time, band, PSF, zeropoint).
 
-|detector_visit_doi|
+|visit_doi|
 
 
 Access
 ======
 
-**The detector visit processing summary catalog is not yet accessible.**
+**The visit metadata catalog is not yet accessible.**
 
 TAP
 ---
 
-* Table name: ``DetectorVisitProcessingSummary``
-* Schema: `APDB DetectorVisitProcessingSummary table <https://sdm-schemas.lsst.io/apdb.html#DetectorVisitProcessingSummary>`_
+* Table name: ``TBD``
+* Schema: TBD
 
 
 Butler

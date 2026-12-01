@@ -45,7 +45,7 @@
 
 .. |numbered_identifications_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: numbered_identifications searchable catalog |doi_image| ``<doi-tbd>``
 
-.. |detector_visit_doi| replace:: *Citation*: ``<placeholder detector visit processing summary catalog DOI>``
+.. |visit_doi| replace:: *Citation*: ``<placeholder detector visit processing summary catalog DOI>``
 
 .. |source_doi| replace:: *Citation*: ``<placeholder for direct-image source catalog DOI>``
 

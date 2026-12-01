@@ -4,11 +4,6 @@
 Current identifications
 #######################
 
-.. important::
-
-   Prompt catalogs are not yet available.
-
-
 The current identifications catalog produced by the `Minor Planet Center <https://minorplanetcenter.net/>`_ (MPC).
 
 * Schema: `PPDB Current identifications table <https://sdm-schemas.lsst.io/ppdb.html#current_identifications>`_

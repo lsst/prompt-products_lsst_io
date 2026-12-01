@@ -111,6 +111,18 @@ Longer tutorials with a learning objective of executing an end-to-end scientific
     301/notebook-301-1.rst
 
 
+
+304. Extragalactic transients
+-----------------------------
+
+.. toctree::
+    :titlesonly:
+    :glob:
+
+    304/notebook-304-1.rst
+    304/notebook-304-2.rst
+
+
 .. _notebook-400:
 
 400. Special datasets

@@ -4,11 +4,6 @@
 SS observation
 ##############
 
-.. important::
-
-   Prompt catalogs are not yet available.
-
-
 Rubin's observations of Solar System objects accepted by the Minor Planet Center (MPC), each with the measurement it was submitted from.
 
 * Schema: `PPDB SSObservation table <https://sdm-schemas.lsst.io/ppdb.html#SSObservation>`_
