@@ -1,7 +1,8 @@
 .. _notebook-202-9:
 
-###################################################
-202.9. Numbered identifications table (Coming soon)
-###################################################
+#####################################
+202.9. Numbered identifications table
+#####################################
 
-Coming soon.
+.. raw:: html
+    :file: 202_09_Numbered_identifications.html

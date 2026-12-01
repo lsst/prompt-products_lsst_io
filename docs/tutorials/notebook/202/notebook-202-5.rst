@@ -1,7 +1,8 @@
 .. _notebook-202-5:
 
-#########################################
-202.5. SS Observation table (Coming soon)
-#########################################
+###########################
+202.5. SS Observation table
+###########################
 
-Coming soon.
+.. raw:: html
+    :file: 202_05_SS_observation.html
