@@ -12,8 +12,8 @@ Vera C. Rubin Observatory Prompt Products
 
 .. important::
 
-   The DIA-based Prompt Products Database (PPDB) catalogs are now available, with the exception of the visit metadata table.
-   Prompt images, and source tables for those images, are not yet available.
+   The DIA-based Prompt Products Database (PPDB) catalogs are now available.
+   Prompt images (visit and difference), the template images, the visit metadata table, and the visit source table are not yet available.
    This documentation website is currently under development.
 
 
