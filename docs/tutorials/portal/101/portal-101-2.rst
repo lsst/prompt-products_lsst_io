@@ -88,9 +88,9 @@ Change the radius from 10 arcseconds to 100 arcseconds. Click “Search” in th
 When the query is completed, the Results tab will populate with the returned data.
 Figure 6 shows the “Coverage” map in the upper-left corner, the default plot (RA versus Dec), and a data table at the bottom of the screen.
 This search returns 68 diaObjects.
-Click an individual row in the data table to highlight the corresponding object on both the map and the plot. 
+Click an individual row in the data table to highlight the corresponding object on both the map and the plot.
 Users can record the associated diaObjectId for any object of interest.
-A known supernova can be found in this query, diaObjectId = 170028510695916335. Scroll to find the diaObjectId and then click on the row.  
+A known supernova can be found in this query, diaObjectId = 170028510695916335. Scroll to find the diaObjectId and then click on the row.
 The Coverage map and Active Chart will highlight the object.
 
 .. figure:: images/portal-101-2-6.png
