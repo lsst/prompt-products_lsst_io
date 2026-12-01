@@ -26,8 +26,10 @@ Rubin staff will respond to all questions posted there.
 
 In a web browser, go to `data.lsst.cloud <https://data.lsst.cloud/>`_, log in, and click on the "Portal" panel.
 
-A known supernova will be investigated in this tutorial.
-First, a light curve will be retrieved, next a table join will be used to discover all variable sources within a small search radius.
+A known supernova serves as the starting point for this tutorial.
+First, a light curve is retrieved from the ``diaForcedSource`` table.
+The workflow is then extended to a more realistic scenario in which only an approximate sky position is available.
+An ADQL table join is used to identify sources within the search area and retrieve their light curves, enabling the likely counterpart to be identified.
 
 **1.1. Select “Prompt Catalogs” tab.**
 
