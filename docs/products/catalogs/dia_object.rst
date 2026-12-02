@@ -36,9 +36,11 @@ A "DIA object" is an astrophysical transient or variable object at a static sky 
 The DIA object table is created by associating DIA sources within a 1 arcsecond radius.
 The DIA object table contains derived per-filter variability parameters (e.g., the minimum, mean, maximum and standard deviation of the difference-image fluxes).
 
-**Note:** Positions and per-band aggregate parameters are computed from the DiaSources associated with the object within the APDB history window (360 days by default) up to the visit that last updated it.
+Notes and known issues:
 
-**Note:** The ``firstDiaSourceMjdTai`` and ``lastDiaSourceMjdTai`` columns were added when alert production restarted at the end of October 2026, and they are unpopulated for any DIA object that was not redetected after that time.
+* Positions and per-band aggregate parameters are computed from the DiaSources associated with the object within the APDB history window (360 days by default) up to the visit that last updated it.
+* The ``firstDiaSourceMjdTai`` and ``lastDiaSourceMjdTai`` columns were added when alert production restarted at the end of October 2026, and they are unpopulated for any DIA object that was not redetected after that time.
+* There is a :doc:`/overview/known-issues/index` wherein the column ``nDiaSources`` represents the number of DIA sources in the alert light curve, and is not always equal to the number of rows in the ``DiaSource`` table with a matching ``diaObjectId``.
 
 Processing
 ----------
