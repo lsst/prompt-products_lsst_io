@@ -45,7 +45,7 @@ Select the "Prompt Catalogs” tab (Figure 1).
 
 Click on "Edit ADQL" at upper right shown in Figure 1.
 Enter the following ADQL statement and click "Search" at lower left (Figure 2).
-This query will return all forced photometry measurements for a known supernova, diaObjectId = 170028510695916335.
+This query will return all forced photometry measurements for a known supernova, ``diaObjectId`` = 170028510695916335.
 
 
 .. code-block:: SQL
@@ -68,7 +68,7 @@ This query will return all forced photometry measurements for a known supernova,
 Results Tab from the ADQL query search are shown in Figure 3.
 The upper-right shows a coverage map with the supernova shown in a pink box.
 Users can use mouse scroll functions to zoom in. The upper-left shows a default plot of RA versus Dec.
-The bottom table lists 68 diaForcedSourceId measurements on the diaObjectId.
+The bottom table lists 68 ``diaForcedSourceId`` measurements on the ``diaObjectId``.
 
 .. figure:: images/portal-101-3-3.png
     :name: portal-101-3-3
@@ -80,7 +80,7 @@ The bottom table lists 68 diaForcedSourceId measurements on the diaObjectId.
 **1.4. Plot lightcurve.**
 
 To plot the light curve, click on the gear icon in the upper-right “Active Chart” area. A “Plot Parameters” pop-up will appear (Figure 4).
-Click in the “X:” box and select “midpointMjdTai”.  Click in the “Y:” box and select “psfFlux”. Click “Apply” then close.
+Click in the “X:” box and select ``midpointMjdTai``.  Click in the “Y:” box and select ``psfFlux``. Click “Apply” then close.
 
 .. figure:: images/portal-101-3-4.png
     :name: portal-101-3-4
@@ -110,7 +110,7 @@ Click on the “Group by:” box and select “band” to retrieve a color-coded
 
 **2. Retrieve light curve with a table JOIN.**
 
-The first scenario in this tutorial demonstrates how to retrieve a light curve with the diaObjectId of a known object.
+The first scenario in this tutorial demonstrates how to retrieve a light curve with the ``diaObjectId`` of a known object.
 This section demonstrates how to use an ADQL table JOIN to investigate a region of space to identify variable objects and retrieve a light curve in one step.
 
 NOTE: The ADQL code provided below uses a small spatial query to limit the number of variable objects returned.
@@ -119,7 +119,7 @@ This use-case assumes the user knows the general coordinates of an object and is
 
 **2.1. Perform new ADQL query.**
 
-Using an ADQL table JOIN allows the user to locate diaObjects and retrieve light curves for multiple objects in one step.
+Using an ADQL table JOIN allows the user to locate DIA Objects and retrieve light curves for multiple objects in one step.
 As a precaution, this technique should only be used with limited spatial constraints, temporal constraints, and quality cuts.
 Otherwise, the results will be overwhelmed with entries of only one or two variable objects with many diaForcedSource measurements.
 For this example query, the spatial query is small and centered on the known supernova from part 1 of this tutorial and the number of diaSources is set to greater than 50.
@@ -143,7 +143,7 @@ Return to the “Prompt Catalogs” tab (Figure 7), select “Edit ADQL” in th
 
 **2.2. Review results.**
 
-The ADQL query retrieves 7 diaObjects within 0.2 degrees from the general location of the supernova.
+The ADQL query retrieves 7 DIA Objects within 0.2 degrees from the general location of the supernova.
 
 .. figure:: images/portal-101-3-8.png
     :name: portal-101-3-8
@@ -163,7 +163,7 @@ and then click apply to retrieve the light curve for all 7 objects. The next ste
     Figure 9: Change “Active Chart” parameters to display light curves.
 
 
-**2.3. Select one object from diaObjectId to view light curve.**
+**2.3. Select one object from ``diaObjectId`` to view light curve.**
 
 Click within the drop-down table header box to select one object to see the light curve of that object within the time restrictions shown in the ADQL query. Click “Apply” (Figure 10).
 
@@ -176,7 +176,7 @@ Click within the drop-down table header box to select one object to see the ligh
 
 **2.4. Review results.**
 
-Results are shown in Figure 11.  Group the results by band as shown in Figure 6 above. Select a different diaObjectId to view the light curve.
+Results are shown in Figure 11.  Group the results by band as shown in Figure 6 above. Select a different ``diaObjectId`` to view the light curve.
 
 .. figure:: images/portal-101-3-11.png
     :name: portal-101-3-11
