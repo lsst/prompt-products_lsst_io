@@ -26,7 +26,7 @@ This situation is most common for deep drilling fields but can also occur in fie
 Variability characterization
 ----------------------------
 
-A small set of light curve characterization parameters (timeseries features) are calculated for all ``DiaObjects``.
+A small set of light curve characterization parameters (timeseries features) are calculated for all ``DiaObjects`` using the associated ``DiaSources``.
 
 
 
