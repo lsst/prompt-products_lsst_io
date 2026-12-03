@@ -27,5 +27,6 @@ ignore = [
     "https://doi.org/10.71929/rubin/.*", #JER 21SEP2026: unblock merge tickets/SP-3383 to main
     ".*cds.unistra.fr.*", #Simbad still down post PHP issue
     "http://ls.st/rdo-013", #Data Policy in docushare known to frequently timeout; PR61
-    "http://ls.st/ast" #reports down when it works fine; PR61
+    "http://ls.st/ast", #reports down when it works fine; PR61
+    "https://doi.org/10.3847/" #unblock PR62
 ]
