@@ -45,7 +45,7 @@ These associations remain in the ``NearbySSO`` table until the observations are 
 Use this table for the most recent -- but not yet confirmed by the MPC -- associations of Rubin observations to moving objects.
 
 The ``SSObservation`` table contains the Rubin observations of known solar system objects that have been submitted to and accepted by the MPC.
-This includes the entire records of their associated detections (be they from a ``DiaSource`` or ``Source`` table, and from Prompt processing or another data relase).
+This includes the entire records of their associated detections (be they from a ``DiaSource`` or ``Source`` table, and from Prompt processing or another data release).
 The ``SSObject`` table contains the per-object properties for all of the objects accepted by the MPC.
 Use these tables for all MPC-confirmed associations of Rubin observations to moving objects.
 
