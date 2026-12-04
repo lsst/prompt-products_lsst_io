@@ -32,9 +32,12 @@ In a web browser, go to `data.lsst.cloud <https://data.lsst.cloud/>`_, log in an
 
     Figure 1: Log into the Portal Aspect of the Rubin Science Platform at data.lsst.cloud.
 
-**2. Select the "Prompt Catalogs" tab**
+**2. Select the "Prompt Catalogs" tab and review "UI assisted" interface.**
 
-Click on the “Prompt Catalogs” tab at the top (Figure 2).
+
+Click the "Prompt Catalogs" tab at the top (Figure 2).
+The default view is *UI assisted*, which provides controls for selecting table collections, tables, and for entering search constraints.
+Hover over interface elements or click the question mark icons to view brief explanations of available features.
 
 .. figure:: images/portal-101-2-2.png
     :name: portal-101-2-2
@@ -45,7 +48,6 @@ Click on the “Prompt Catalogs” tab at the top (Figure 2).
 
 **3. Find additional information.**
 
-In the "Prompt Catalogs" tab (Figure 2) use the mouse to hover over the components of the UI or click on the question marks to see pop-up explanations of the functionality.
 Hover mouse within a description box of the table to reveal three dots on the right side of the cell.
 Click the three dots and select “View full text” to view the full description (Figure 3).
 
@@ -72,7 +74,6 @@ Additional tables can be explored by using the drop-down arrow on the right.
 **5. Enter constraints.**
 
 In the Enter Constraints section, enter “63.469, -46.685” into the Spatial “Coordinates or Object Name” field.
-Click “Search” in the lower left corner.
 
 
 .. figure:: images/portal-101-2-5.png
@@ -82,38 +83,32 @@ Click “Search” in the lower left corner.
     Figure 5: Enter Spatial constraints and click “Search”.
 
 
-**6. Review results.**
+**6. Generate an ADQL query from the UI assisted search.**
 
-When the query is completed, the Results tab will populate with the returned data.
-Figure 6 shows the “Coverage” map in the upper-left corner, the default plot (RA versus Dec), and a data table at the bottom of the screen.
+Searches can be constructed entirely within the UI assisted interface.
+Alternatively, after selecting the desired tables and entering search constraints, click Populate and edit ADQL to generate the equivalent ADQL query (Figure 6).
+The generated query is displayed in the ADQL editor and can be reviewed or modified before execution.
+Toggle between the UI assisted and Edit ADQL views using the button in the upper-right corner.
+Click Search to execute the query from either the "UI assisted" interface or the "Edit ADQL" interface.
 
+Note: The UI assisted view can be used to generate an initial ADQL query. However, changes made directly in the Edit ADQL view are not synchronized with the UI assisted interface.
 
 .. figure:: images/portal-101-2-6.png
     :name: portal-102-2-6
-    :alt: Review results.
+    :alt: Switch query from UI assist to ADQL.
 
-    Figure 6: Review results. In the table, scroll down to find the diaObjectId ending in 335 to find the supernova.
+    Figure 6: Switch query from UI assist to ADQL.
 
 
-**7. Convert UI Assisted query into ADQL query.**
+**7. Review results.**
 
-To convert a UI assisted query into an ADQL query, click on the “Prompt Catalogs” tab at the top of the portal interface to go back to the UI search.
-Next, click on the “Populate and edit ADQL” button at the bottom (Figure 7).
+When the query is complete, the Results tab will populate with the returned data.
+Figure 7 shows the “Coverage” map in the upper-left corner, the default plot (RA versus Dec), and a data table at the bottom of the screen.
+
 
 .. figure:: images/portal-101-2-7.png
     :name: portal-102-2-7
-    :alt: Switch query from UI assist to ADQL.
+    :alt: Review results.
 
-    Figure 7: Switch query from UI assist to ADQL.
+    Figure 7: Review results.
 
-**8. Revew Advanced ADQL screen.**
-
-The portal will switch to the Advanced ADQL screen (Figure 8) and display an ADQL query based on the constraints specified in the previous screen.
-If needed, users can modify the query in this window.
-Click “Search” at the lower-left corner to submit the query. Click “UI assisted” at the top right to switch back to the UI window.
-
-.. figure:: images/portal-101-2-8.png
-    :name: portal-102-2-8
-    :alt: ADQL query based on the UI assist query.
-
-    Figure 8: Advanced ADQL window with ADQL query based on the UI assist query.
