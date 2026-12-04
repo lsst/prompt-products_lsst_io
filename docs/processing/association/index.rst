@@ -4,8 +4,6 @@
 Source Association
 ##################
 
-
-
 DIA object association
 ======================
 
@@ -17,8 +15,42 @@ Each associated ``DiaSource`` will either have a non-null ``diaObjectId`` or ``s
 
 The time (in MJD, TAI) when a ``DiaSource`` was reassociated from a ``DiaObject`` to ``SSObject`` (if such reassociation happens) will be included in the ``DiaSource`` catalog.
 
+Duplication
+-----------
+Because is run in real time, if two consecutive images of the same sky area are processed simultaneously, it is possible for two new ``DiaObjects`` to be created at the same position.
+These duplicates will be cleaned up in morning processing.
+Similarly, alerts may not include the ``DiaSources`` from images taken immediately prior to the current image.
+Such ``DiaSources`` will appear in future alerts to that ``DiaObject``, however.
+This situation is most common for deep drilling fields but can also occur in field overlaps.
+
+Variability characterization
+----------------------------
+
+A small set of light curve characterization parameters (timeseries features) are calculated for all ``DiaObjects`` using the associated ``DiaSources``.
+
+
+
 Solar System object association
--------------------------------
+===============================
+
+The association of Rubin observations with known solar system objects is different for alerts and the Prompt Products Database (PPDB).
+Alert packets have records from an ``SSSource`` table, but in the PPDB this has been replaced with the ``SSObservation`` table.
+
+PPDB
+----
+
+During :doc:`/processing/moving/index`, for a given observation (visit) the predicted locations of known solar system objects are cross-matched to the difference-image sources (DIA sources).
+All DIA sources within a radius of 5 arcsec of asteroids, or 15 arcsec for comets and interstellar objects, are considered a preliminary association and their ``DiaSource`` records are stored in the ``NearbySSO`` table with a ``diaDistanceRank`` of 1 for the nearest match, 2 for the next, and so on.
+These associations remain in the ``NearbySSO`` table until the observations are submitted to and accepted by the MPC.
+Use this table for the most recent -- but not yet confirmed by the MPC -- associations of Rubin observations to moving objects.
+
+The ``SSObservation`` table contains the Rubin observations of known solar system objects that have been submitted to and accepted by the MPC.
+This includes the entire records of their associated detections (be they from a ``DiaSource`` or ``Source`` table, and from Prompt processing or another data release).
+The ``SSObject`` table contains the per-object properties for all of the objects accepted by the MPC.
+Use these tables for all MPC-confirmed associations of Rubin observations to moving objects.
+
+Alerts
+------
 
 Alerts for ``DiaSources`` with known solar system objects predicted to be within the 1-arcsecond association radius of the ``DiaSource`` detection include the ``ssSource`` records for each solar system object (SSO).
 The ``ssSource`` table contains information derived from the known orbit of the associated solar system object and the current observation of the ``DiaSource``.
@@ -38,23 +70,4 @@ The along-track and cross-track ephemeris offsets (``ephOffsetAlongTrack`` and `
 To decipher ambiguous associations, the ``diaDistanceRank``, ephemeris offsets, and multiple associated detections can be used.
 Orbit-fitting, performed by the IAU Minor Planet Center (MPC), after ``DiaSource`` detections associated with known solar system objects in the above ranked system are submitted to the MPC and subsequently ingested by the Solar System Processing pipelines in the ``mpc_orbits`` catalog, will provide the most concrete solar system object association.
 
-Variability characterization
-----------------------------
 
-A small set of light curve characterization parameters (timeseries features) are calculated for all ``DiaObjects``.
-
-
-Alert Production Database
-=========================
-
-The live results of association are held in a Cassandra database known as the Alert Production Database (APDB).
-
-Daily exports of the APDB contents will be make available to Data Rights holders for query in the Prompt Products Database (PPDB).
-
-Duplication
------------
-Because is run in real time, if two consecutive images of the same sky area are processed simultaneously, it is possible for two new ``DiaObjects`` to be created at the same position.
-These duplicates will be cleaned up in morning processing.
-Similarly, alerts may not include the ``DiaSources`` from images taken immediately prior to the current image.
-Such ``DiaSources`` will appear in future alerts to that ``DiaObject``, however.
-This situation is most common for deep drilling fields but can also occur in field overlaps.
