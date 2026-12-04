@@ -56,9 +56,8 @@ Click the three dots and select “View full text” to view the full descriptio
     Figure 3: Find additional information by clicking on the three dots in a description cell.
 
 
-**4. Set up PPBD spatial query.**
 
-**4.1 Select the table to query.**
+**4. Select the table to query.**
 
 In the Tables dropdown menu, to the right of the Tables Collection box, verify default table ``ppdb.DiaObject`` is shown (Figure 4).
 Additional tables can be explored by using the drop-down arrow on the right.
@@ -70,10 +69,10 @@ Additional tables can be explored by using the drop-down arrow on the right.
     Figure 4: Select ppdb.DiaObject table.
 
 
-**4.2 Enter constraints.**
+**5. Enter constraints.**
 
-In the Enter Constraints section, enter “151.5925, 1.1583” into the Spatial “Coordinates or Object Name” field.
-Change the radius from 10 arcseconds to 100 arcseconds. Click “Search” in the lower left corner.
+In the Enter Constraints section, enter “63.469, -46.685” into the Spatial “Coordinates or Object Name” field.
+Click “Search” in the lower left corner.
 
 
 .. figure:: images/portal-101-2-5.png
@@ -83,15 +82,11 @@ Change the radius from 10 arcseconds to 100 arcseconds. Click “Search” in th
     Figure 5: Enter Spatial constraints and click “Search”.
 
 
-**4.3. Review results.**
+**6. Review results.**
 
 When the query is completed, the Results tab will populate with the returned data.
 Figure 6 shows the “Coverage” map in the upper-left corner, the default plot (RA versus Dec), and a data table at the bottom of the screen.
-This search returns 68 diaObjects.
-Click an individual row in the data table to highlight the corresponding object on both the map and the plot.
-Users can record the associated diaObjectId for any object of interest.
-A known supernova can be found in this query, diaObjectId = 170028510695916335. Scroll to find the diaObjectId and then click on the row.
-The Coverage map and Active Chart will highlight the object.
+
 
 .. figure:: images/portal-101-2-6.png
     :name: portal-102-2-6
@@ -100,7 +95,7 @@ The Coverage map and Active Chart will highlight the object.
     Figure 6: Review results. In the table, scroll down to find the diaObjectId ending in 335 to find the supernova.
 
 
-**5. Convert UI Assisted query into ADQL query.**
+**7. Convert UI Assisted query into ADQL query.**
 
 To convert a UI assisted query into an ADQL query, click on the “Prompt Catalogs” tab at the top of the portal interface to go back to the UI search.
 Next, click on the “Populate and edit ADQL” button at the bottom (Figure 7).
@@ -111,6 +106,7 @@ Next, click on the “Populate and edit ADQL” button at the bottom (Figure 7).
 
     Figure 7: Switch query from UI assist to ADQL.
 
+**8. Revew Advanced ADQL screen.**
 
 The portal will switch to the Advanced ADQL screen (Figure 8) and display an ADQL query based on the constraints specified in the previous screen.
 If needed, users can modify the query in this window.
