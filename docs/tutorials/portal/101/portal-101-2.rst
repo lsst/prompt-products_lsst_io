@@ -36,7 +36,7 @@ In a web browser, go to `data.lsst.cloud <https://data.lsst.cloud/>`_, log in an
 
 
 Click the "Prompt Catalogs" tab at the top (Figure 2).
-The default view is *UI assisted*, which provides controls for selecting table collections, tables, and for entering search constraints.
+The default view is **UI assisted**, which provides controls for selecting table collections, tables, and for entering search constraints.
 Hover over interface elements or click the question mark icons to view brief explanations of available features.
 
 .. figure:: images/portal-101-2-2.png
