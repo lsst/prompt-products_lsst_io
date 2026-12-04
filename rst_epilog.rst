@@ -39,12 +39,6 @@
 
 .. |nearby_sso_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Vera C. Rubin Observatory Prompt Products: NearbySSO searchable catalog |doi_image| https://doi.org/10.71929/rubin/17431210 [:download:`BibTeX </bib/tap-NearbySSO.bib>`]
 
-.. |mpc_orbits_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: mpc_orbits searchable catalog |doi_image| ``<doi-tbd>``
-
-.. |current_identifications_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: current_identifications searchable catalog |doi_image| ``<doi-tbd>``
-
-.. |numbered_identifications_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: numbered_identifications searchable catalog |doi_image| ``<doi-tbd>``
-
 .. |visit_doi| replace:: *Citation*: ``<placeholder detector visit processing summary catalog DOI>``
 
 .. |source_doi| replace:: *Citation*: ``<placeholder for direct-image source catalog DOI>``

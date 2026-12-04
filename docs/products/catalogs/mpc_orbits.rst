@@ -18,7 +18,7 @@ In early 2027, these tables will become accessible via the Butler (see the `time
 TAP
 ---
 
-* |mpc_orbits_doi|
+* *Citation*: This table is a daily copy from the MPC. See the MPC FAQ `How do I credit the MPC in my publication? <https://docs.minorplanetcenter.net/mpc-ops-docs/faqs/#faq-credit-mpc>`_
 * Table name: ``mpc_orbits``
 
 
