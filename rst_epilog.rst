@@ -9,15 +9,15 @@
 
 
 
-.. |lsstcam_doi| replace:: *Citation:* SLAC National Accelerator Laboratory & NSF-DOE Vera C. Rubin Observatory (2025); *The LSST Camera (LSSTCam)* |doi_image| https://doi.org/10.71929/rubin/2571927
-.. |osprae_doi| replace:: *Citation*: **Rubin Observatory Science Pipelines Developers** (2026); The LSST Science Pipelines Software: Optical Survey Pipeline Reduction and Analysis Environment |doi_image| https://doi.org/10.3847/1538-4365/aeb5ed
-.. |tutorials_doi| replace:: *Citation*: NSF-DOE Vera C. Rubin Observatory (2025); *Rubin Observatory LSST Tutorials* |doi_image| https://doi.org/10.11578/rubin/dc.20250909.20
+.. |lsstcam_doi| replace:: *Citation:* SLAC National Accelerator Laboratory & NSF-DOE Vera C. Rubin Observatory (2025); *The LSST Camera (LSSTCam)* |doi_image| https://doi.org/10.71929/rubin/2571927 [:download:`BibTeX </bib/lsstcam.bib>`]
+.. |osprae_doi| replace:: *Citation*: **Rubin Observatory Science Pipelines Developers** (2026); The LSST Science Pipelines Software: Optical Survey Pipeline Reduction and Analysis Environment |doi_image| https://doi.org/10.3847/1538-4365/aeb5ed [:download:`BibTeX </bib/osprae.bib>`]
+.. |tutorials_doi| replace:: *Citation*: NSF-DOE Vera C. Rubin Observatory (2025); *Rubin Observatory LSST Tutorials* |doi_image| https://doi.org/10.11578/rubin/dc.20250909.20 [:download:`BibTeX </bib/tutorials.bib>`]
 
-.. |pp_paper| replace:: *Citation:* **NSF-DOE Vera C. Rubin Observatory** (2026); Alert Production with the Vera C. Rubin Observatory |doi_image| https://doi.org/10.71929/rubin/3019817
+.. |pp_paper| replace:: *Citation:* **NSF-DOE Vera C. Rubin Observatory** (2026); Alert Production with the Vera C. Rubin Observatory |doi_image| https://doi.org/10.71929/rubin/3019817 [:download:`BibTeX </bib/paper.bib>`]
 
-.. |prompt_doi| replace:: *Citation:* **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products |doi_image| https://doi.org/10.71929/rubin/3020138
+.. |prompt_doi| replace:: *Citation:* **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products |doi_image| https://doi.org/10.71929/rubin/3020138 [:download:`BibTeX </bib/dataset.bib>`]
 
-.. |alerts_doi| replace:: *Citation:* **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: alerts |doi_image| https://doi.org/10.71929/rubin/3020139
+.. |alerts_doi| replace:: *Citation:* **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: alerts |doi_image| https://doi.org/10.71929/rubin/3020139 [:download:`BibTeX </bib/misc-alert-packets.bib>`]
 
 .. |raw_image_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2027); Legacy Survey of Space and Time Prompt Products: raw dataset type |doi_image| ``<doi-tbd>``
 .. |visit_image_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2027); Legacy Survey of Space and Time Prompt Products: visit_image dataset type |doi_image| ``<doi-tbd>``
