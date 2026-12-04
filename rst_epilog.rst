@@ -25,19 +25,19 @@
 .. |difference_image_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2027); Legacy Survey of Space and Time Prompt Products: difference_image dataset type |doi_image| ``<doi-tbd>``
 
 .. |dia_object_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2027); Legacy Survey of Space and Time Prompt Products: dia_object dataset type |doi_image| ``<doi-tbd>``
-.. |DiaObject_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: DiaObject searchable catalog |doi_image| ``<doi-tbd>``
+.. |DiaObject_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Vera C. Rubin Observatory Prompt Products: DiaObject searchable catalog |doi_image| https://doi.org/10.71929/rubin/17431205 [:download:`BibTeX </bib/tap-DiaObject.bib>`]
 
 .. |dia_source_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2027); Legacy Survey of Space and Time Prompt Products: dia_source dataset type |doi_image| ``<doi-tbd>``
-.. |DiaSource_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: DiaSource searchable catalog |doi_image| ``<doi-tbd>``
+.. |DiaSource_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Vera C. Rubin Observatory Prompt Products: DiaSource searchable catalog |doi_image| https://doi.org/10.71929/rubin/17431206 [:download:`BibTeX </bib/tap-DiaSource.bib>`]
 
 .. |dia_object_forced_source_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2027); Legacy Survey of Space and Time Prompt Products: dia_object_forced_source dataset type |doi_image| ``<doi-tbd>``
-.. |DiaForcedSource_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: DiaForcedSource searchable catalog |doi_image| ``<doi-tbd>``
+.. |DiaForcedSource_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Vera C. Rubin Observatory Prompt Products: DiaForcedSource searchable catalog |doi_image| https://doi.org/10.71929/rubin/17431207 [:download:`BibTeX </bib/tap-DiaForcedSource.bib>`]
 
-.. |ss_object_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: SSObject searchable catalog |doi_image| ``<doi-tbd>``
+.. |ss_object_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Vera C. Rubin Observatory Prompt Products: SSObject searchable catalog |doi_image| https://doi.org/10.71929/rubin/17431208 [:download:`BibTeX </bib/tap-SSObject.bib>`]
 
-.. |ss_observation_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: SSObservation searchable catalog |doi_image| ``<doi-tbd>``
+.. |ss_observation_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Vera C. Rubin Observatory Prompt Products: SSObservation searchable catalog |doi_image| https://doi.org/10.71929/rubin/17431209 [:download:`BibTeX </bib/tap-SSObservation.bib>`]
 
-.. |nearby_sso_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: NearbySSO searchable catalog |doi_image| ``<doi-tbd>``
+.. |nearby_sso_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Vera C. Rubin Observatory Prompt Products: NearbySSO searchable catalog |doi_image| https://doi.org/10.71929/rubin/17431210 [:download:`BibTeX </bib/tap-NearbySSO.bib>`]
 
 .. |mpc_orbits_doi| replace:: *Citation*: **NSF-DOE Vera C. Rubin Observatory** (2026); Legacy Survey of Space and Time Prompt Products: mpc_orbits searchable catalog |doi_image| ``<doi-tbd>``
 
