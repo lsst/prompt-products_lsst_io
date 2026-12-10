@@ -71,6 +71,10 @@ jobs:
 
   upload:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      pull-requests: write
     needs: [lint, build, linkcheck]
 
     steps:
@@ -84,10 +88,11 @@ jobs:
         with:
           python-version: ${{ env.PYTHON_VERSION }}
 
-      - name: Upload to LSST the Docs
-        uses: lsst-sqre/ltd-upload@v1
+      - name: Upload to Docverse
+        uses: lsst-sqre/docverse-upload@v2
         with:
+          org: rubin
           project: "prompt-products"
           dir: "_build/html"
-          username: ${{ secrets.LTD_USERNAME }}
-          password: ${{ secrets.LTD_PASSWORD }}
+          github-token: ${{ github.token }}
+          comment-on-pr: "true"
