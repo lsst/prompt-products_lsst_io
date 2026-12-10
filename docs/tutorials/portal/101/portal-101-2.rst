@@ -78,15 +78,15 @@ In the Enter Constraints section, enter “63.469, -46.685” into the Spatial �
 
 .. figure:: images/portal-101-2-5.png
     :name: portal-101-2-5
-    :alt: Enter constraints, add RA/DEC, search radius.
+    :alt: Enter constraints, add RA/DEC.
 
-    Figure 5: Enter Spatial constraints and click “Search”.
+    Figure 5: Enter Spatial constraints.
 
 
 **6. Generate an ADQL query from the UI assisted search.**
 
 Searches can be constructed entirely within the UI assisted interface.
-Alternatively, after selecting the desired tables and entering search constraints, click Populate and edit ADQL to generate the equivalent ADQL query (Figure 6).
+Alternatively, after selecting the desired tables and entering search constraints, click "Populate and edit ADQL" to generate the equivalent ADQL query (Figure 6).
 The generated query is displayed in the ADQL editor and can be reviewed or modified before execution.
 Toggle between the UI assisted and Edit ADQL views using the button in the upper-right corner.
 Click Search to execute the query from either the "UI assisted" interface or the "Edit ADQL" interface.
@@ -95,9 +95,9 @@ Note: The UI assisted view can be used to generate an initial ADQL query. Howeve
 
 .. figure:: images/portal-101-2-6.png
     :name: portal-102-2-6
-    :alt: Switch query from UI assist to ADQL.
+    :alt: Click "Populate and edit ADQL" to generate an ADQL query from the "UI assisted" interface.
 
-    Figure 6: Switch query from UI assist to ADQL.
+    Figure 6: Click "Populate and edit ADQL" to generate an ADQL query from the "UI assisted" interface.
 
 
 **7. Review results.**
