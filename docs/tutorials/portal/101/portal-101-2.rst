@@ -73,7 +73,7 @@ Additional tables can be explored by using the drop-down arrow on the right.
 
 **5. Enter constraints.**
 
-This tutorial will investigate `SN206aeud <https://www.wis-tns.org/object/2026aeud>`_.
+This tutorial will investigate `SN2026aeud <https://www.wis-tns.org/object/2026aeud>`_.
 In the "Enter Constraints" section, enter the SN coordinates “63.469, -46.685” into the Spatial “Coordinates or Object Name” field.
 
 
