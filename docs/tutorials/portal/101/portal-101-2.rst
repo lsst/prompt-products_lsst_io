@@ -86,10 +86,10 @@ In the "Enter Constraints" section, enter coordinates “63.469, -46.685” into
 
 **6. Generate an ADQL query from the UI assisted search.**
 
-Searches can be constructed entirely within the UI assisted interface by adding constraints in the left hand constraint boxes or by adding values within the data table.
+Searches can be constructed entirely within the "UI assisted" interface by adding constraints in the left hand constraint boxes or by adding values within the data table.
 Alternatively, after selecting the desired tables and entering search constraints, click "Populate and edit ADQL" (Figure 5 lower right) to generate the equivalent ADQL query (Figure 6).
 The generated query is displayed in the ADQL editor and can be reviewed or modified before execution.
-Toggle between the UI assisted and Edit ADQL views using the button in the upper-right corner.
+Toggle between the "UI assisted" and "Edit ADQL" views using the button in the upper-right corner.
 Click Search (Figure 5 lower left) to execute the query from either the "UI assisted" interface or the "Edit ADQL" interface.
 
 Note: The UI assisted view can be used to generate an initial ADQL query. However, changes made directly in the Edit ADQL view are not synchronized with the UI assisted interface.
