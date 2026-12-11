@@ -12,7 +12,7 @@ For the Portal Aspect of the Rubin Science Platform (RSP) at data.lsst.cloud.
 
 **Learning objective:** Extract and plot a light curve of a known supernova.
 
-**LSST data products:** ``ppdb.DiaObject``, ``ppdb.DiaSource``, ``ppdb.DiaForcedSource``
+**LSST data products:** ``ppdb.DiaForcedSource``
 
 **Credit:** Originally developed by the Rubin Community Science team.
 Please consider acknowledging them if this tutorial is used for the preparation of journal articles, software releases, or other tutorials.
@@ -26,9 +26,9 @@ Rubin staff will respond to all questions posted there.
 
 In a web browser, go to `data.lsst.cloud <https://data.lsst.cloud/>`_, log in, and click on the "Portal" panel.
 
-A known supernova serves as the starting point for this tutorial.
-First, a light curve is retrieved from the ``ppdb.diaForcedSource`` table.
-Next, the difference-image PSF flux detections for SN 2026aeud is plotted using an ADQL table join on the ``ppdb.DiaObject`` and ``ppdb.DiaSource`` tables.
+
+A light curve of a known supernova (SN 2026aeud) is retrieved from the ``ppdb.diaForcedSource`` table using the ``diaObjectId`` discovered in the preceding tutorial.
+
 
 **2. Select “Prompt Catalogs” tab.**
 
