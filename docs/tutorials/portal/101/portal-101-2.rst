@@ -104,7 +104,7 @@ Note: The UI assisted view can be used to generate an initial ADQL query. Howeve
 **7. Review results.**
 
 When the query is complete, the Results tab will populate with the returned data.
-Figure 7 shows the “Coverage” map in the upper-left corner, the default plot (RA versus Dec), and a data table at the bottom of the screen.
+Figure 7 shows the “Coverage” map in the upper-left corner, the default plot (RA versus Dec), and a data table at the bottom of the screen which contains the ``diaObjectId`` for the supernova. The next tutorial will demonstrate how to retrieve the light curve.
 
 
 .. figure:: images/portal-101-2-7.png
