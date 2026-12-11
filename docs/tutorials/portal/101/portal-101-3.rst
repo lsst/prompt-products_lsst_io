@@ -12,7 +12,7 @@ For the Portal Aspect of the Rubin Science Platform (RSP) at data.lsst.cloud.
 
 **Learning objective:** Extract and plot a light curve of a known supernova.
 
-**LSST data products:** ``ppdb.DiaForcedSource``
+**LSST data products:** ``ppdb.DiaForcedSource``, ``ppdb.DiaObject``, ``ppdb.DiaSource``
 
 **Credit:** Originally developed by the Rubin Community Science team.
 Please consider acknowledging them if this tutorial is used for the preparation of journal articles, software releases, or other tutorials.
@@ -24,10 +24,11 @@ Rubin staff will respond to all questions posted there.
 
 **1. Log into the RSP and enter the Portal Aspect.**
 
+
+A light curve of a known supernova (SN 2026aeud) is retrieved from the ``ppdb.diaForcedSource`` table using the ``diaObjectId`` discovered in the preceding tutorial and by using an ADQL table join of the ``ppdb.DiaObject`` and ``ppdb.DiaSource`` tables with the spatial coordinates of the supernova.
+
+
 In a web browser, go to `data.lsst.cloud <https://data.lsst.cloud/>`_, log in, and click on the "Portal" panel.
-
-
-A light curve of a known supernova (SN 2026aeud) is retrieved from the ``ppdb.diaForcedSource`` table using the ``diaObjectId`` discovered in the preceding tutorial.
 
 
 **2. Select “Prompt Catalogs” tab.**
@@ -109,3 +110,35 @@ Click on the “Group by:” box and select “band” to retrieve a color-coded
     :alt: Final light curve.
 
     Figure 6: Final light curve with filter band color coding.
+
+**8. Retrieve light curve with a table JOIN ADQL query.**
+
+Return to the “Prompt Catalogs” tab (Figure 7), select “Edit ADQL” in the upper right corner, enter the following ADQL query into the query box, and then click “Search” at the lower left corner.
+This query uses spatial query and a table join and retrieves measurements from the ``ppdb.DiaObject`` and ``ppdb.DiaSource`` tables.
+
+.. code-block:: SQL
+
+    SELECT diao.diaObjectId, diao.ra, diao.dec, dias.psfFlux, dias.psfFluxErr, dias.band, dias.midpointMjdTai
+    FROM ppdb.DiaObject AS diao
+    JOIN ppdb.DiaSource AS dias ON dias.diaObjectId = diao.diaObjectId
+    WHERE CONTAINS(POINT('ICRS', diao.ra, diao.dec),
+                   CIRCLE('ICRS', 63.469749, -46.685906, 1.0/3600.0)) = 1
+
+
+.. figure:: images/portal-101-3-7.png
+    :name: portal-101-3-7
+    :alt: Enter new ADQL query.
+
+    Figure 7: Enter new ADQL query.
+
+
+**9. Review results.**
+
+Follow the steps outlined in steps 5 and 6 above to plot a light curve with band color coding.
+Notice the two methods produce a slightly different light curve.
+
+.. figure:: images/portal-101-3-8.png
+    :name: portal-101-3-8
+    :alt: Review results of the table join light curve.
+
+    Figure 8: Review light curve generated from a table join.
