@@ -8,7 +8,7 @@ For the Portal Aspect of the Rubin Science Platform (RSP) at data.lsst.cloud.
 
 **Data Release:** Prompt Products
 
-**Last verified to run:** 2026-12-01
+**Last verified to run:** 2026-12-11
 
 **Learning objective:** Set up and execute a spatial query in the Prompt Products Database (PPDB) with the Portal's graphical user interface (UI), without writing ADQL.
 
@@ -36,7 +36,7 @@ In a web browser, go to `data.lsst.cloud <https://data.lsst.cloud/>`_, log in an
 
 
 Click the "Prompt Catalogs" tab at the top (Figure 2).
-The default view is **UI assisted**, which provides controls for selecting table collections, tables, and for entering search constraints.
+The default view is "UI assisted", which provides controls for selecting table collections, tables, and for entering search constraints.
 Hover over interface elements or click the question mark icons to view brief explanations of available features.
 
 .. figure:: images/portal-101-2-2.png
@@ -73,6 +73,7 @@ Additional tables can be explored by using the drop-down arrow on the right.
 
 **5. Enter constraints.**
 
+For this example, input the coordinates of a known supernova (SN 2026aeud) to find the ``diaObjectId``.
 In the "Enter Constraints" section, enter coordinates “63.469, -46.685” into the Spatial “Coordinates or Object Name” field.
 
 
@@ -85,11 +86,11 @@ In the "Enter Constraints" section, enter coordinates “63.469, -46.685” into
 
 **6. Generate an ADQL query from the UI assisted search.**
 
-Searches can be constructed entirely within the UI assisted interface.
+Searches can be constructed entirely within the UI assisted interface by adding constraints in the left hand constraint boxes or by adding values within the data table.
 Alternatively, after selecting the desired tables and entering search constraints, click "Populate and edit ADQL" (Figure 5 lower right) to generate the equivalent ADQL query (Figure 6).
 The generated query is displayed in the ADQL editor and can be reviewed or modified before execution.
 Toggle between the UI assisted and Edit ADQL views using the button in the upper-right corner.
-Click Search (figure 5 lower left) to execute the query from either the "UI assisted" interface or the "Edit ADQL" interface.
+Click Search (Figure 5 lower left) to execute the query from either the "UI assisted" interface or the "Edit ADQL" interface.
 
 Note: The UI assisted view can be used to generate an initial ADQL query. However, changes made directly in the Edit ADQL view are not synchronized with the UI assisted interface.
 

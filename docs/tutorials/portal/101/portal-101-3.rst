@@ -8,11 +8,11 @@ For the Portal Aspect of the Rubin Science Platform (RSP) at data.lsst.cloud.
 
 **Data Release:** Prompt Products
 
-**Last verified to run:** 2026-12-01
+**Last verified to run:** 2026-12-11
 
 **Learning objective:** Extract and plot a light curve of a known supernova.
 
-**LSST data products:** ``ppdb.DiaObject``, ``ppdb.DiaForcedSource``
+**LSST data products:** ``ppdb.DiaObject``, ``ppdb.DiaSource``
 
 **Credit:** Originally developed by the Rubin Community Science team.
 Please consider acknowledging them if this tutorial is used for the preparation of journal articles, software releases, or other tutorials.
@@ -45,7 +45,7 @@ Select the "Prompt Catalogs” tab (Figure 1).
 
 Click on "Edit ADQL" at upper right shown in Figure 1.
 Enter the following ADQL statement and click "Search" at lower left (Figure 2).
-This query will return all forced photometry measurements for a known supernova, ``diaObjectId`` = 170028510695916335.
+This query will return all forced photometry measurements for a known supernova, ``diaObjectId`` = 171141218388934752.
 
 
 .. code-block:: SQL
@@ -53,7 +53,7 @@ This query will return all forced photometry measurements for a known supernova,
    SELECT diaForcedSourceId,diaObjectId,ra,dec,psfFlux,psfFluxErr,midpointMjdTai,scienceFlux,scienceFluxErr,
           band
    FROM ppdb.DiaForcedSource
-   WHERE (diaObjectId =170028510695916335)
+   WHERE (diaObjectId =171141218388934752)
 
 
 .. figure:: images/portal-101-3-2.png
@@ -128,12 +128,12 @@ Return to the “Prompt Catalogs” tab (Figure 7), select “Edit ADQL” in th
 
 .. code-block:: SQL
 
-   SELECT dobj.diaObjectId, dobj.ra, dobj.dec, dobj.nDiaSources, dfs.diaForcedSourceId, dfs.psfFlux, dfs.psfFluxErr, dfs.midpointMjdTai, dfs.band
-   FROM ppdb.DiaObject as dobj
-   JOIN ppdb.DiaForcedSource as dfs ON dobj.diaObjectId = dfs.diaObjectId
-   WHERE CONTAINS(POINT('ICRS', dobj.ra, dobj.dec),CIRCLE('ICRS', 151.59, 1.15, 0.2))=1
-   AND dobj.nDiaSources > 50
-   AND dfs.midpointMjdTai BETWEEN 61000 AND 61300
+    SELECT diao.diaObjectId, diao.ra, diao.dec, dias.psfFlux, dias.psfFluxErr, dias.band, dias.midpointMjdTai
+    FROM ppdb.DiaObject AS diao
+    JOIN ppdb.DiaSource AS dias ON dias.diaObjectId = diao.diaObjectId
+    WHERE CONTAINS(POINT('ICRS', diao.ra, diao.dec),
+                   CIRCLE('ICRS', 63.469749, -46.685906, 1.0/3600.0)) = 1
+
 
 .. figure:: images/portal-101-3-7.png
     :name: portal-101-3-7
