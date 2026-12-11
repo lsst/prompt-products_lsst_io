@@ -90,10 +90,14 @@ Searches can be constructed entirely within the "UI assisted" interface by addin
 An optional method to construct a query is to use the ADQL functions within the portal.
 After selecting the desired tables and entering search constraints, click "Populate and edit ADQL" (Figure 5 lower right) to generate the equivalent ADQL query (Figure 6).
 The generated query is displayed in the ADQL editor and can be reviewed or modified before execution.
+
+Note: The UI assisted view can be used to generate an initial ADQL query. However, changes made to the ADQL are not represented in the UI, and vice versa, unless the "Populate and edit ADQL" botton is used.
+
+
 Toggle between the "UI assisted" and "Edit ADQL" views using the button in the upper-right corner.
 Click Search (Figure 5 lower left) to execute the query from either the "UI assisted" interface or the "Edit ADQL" interface.
 
-Note: The UI assisted view can be used to generate an initial ADQL query. However, changes made directly in the Edit ADQL view are not synchronized with the UI assisted interface.
+
 
 .. figure:: images/portal-101-2-6.png
     :name: portal-102-2-6
