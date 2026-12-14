@@ -25,7 +25,8 @@ Rubin staff will respond to all questions posted there.
 **1. Log into the RSP and enter the Portal Aspect.**
 
 
-A light curve of a known supernova (SN 2026aeud) is retrieved from the ``ppdb.diaForcedSource`` table using the ``diaObjectId`` discovered in the preceding tutorial and by using an ADQL table join of the ``ppdb.DiaObject`` and ``ppdb.DiaSource`` tables with the spatial coordinates of the supernova.
+This tutorial demonstrates two methods for retrieving a light curve of the known supernova SN 2026aeud from the ``ppdb.DiaSource`` table.
+The first uses the ``diaObjectId`` identified in the preceding tutorial, while the second uses the supernova's spatial coordinates and an ADQL join between the ``ppdb.DiaObject`` and ``ppdb.DiaSource`` tables.
 
 
 In a web browser, go to `data.lsst.cloud <https://data.lsst.cloud/>`_, log in, and click on the "Portal" panel.
@@ -50,9 +51,9 @@ This query will return all forced photometry measurements for a known supernova,
 
 .. code-block:: SQL
 
-   SELECT diaForcedSourceId,diaObjectId,ra,dec,psfFlux,psfFluxErr,midpointMjdTai,scienceFlux,scienceFluxErr,
+   SELECT diaSourceId,diaObjectId,ra,dec,psfFlux,psfFluxErr,midpointMjdTai,scienceFlux,scienceFluxErr,
           band
-   FROM ppdb.DiaForcedSource
+   FROM ppdb.DiaSource
    WHERE (diaObjectId =171141218388934752)
 
 
@@ -68,7 +69,7 @@ This query will return all forced photometry measurements for a known supernova,
 Results Tab from the ADQL query search are shown in Figure 3.
 The upper-right shows a coverage map with the supernova shown in a red box.
 Users can use mouse scroll functions to zoom in. The upper-left shows a default plot of RA versus Dec.
-The bottom table lists 32 ``diaForcedSourceId`` measurements on the ``diaObjectId``.
+The bottom table lists 38 ``diaSourceId`` measurements on the ``diaObjectId``.
 
 .. figure:: images/portal-101-3-3.png
     :name: portal-101-3-3
@@ -135,7 +136,6 @@ This query uses spatial query and a table join and retrieves measurements from t
 **9. Review results.**
 
 Follow the steps outlined in steps 5 and 6 above to plot a light curve with band color coding.
-Notice the two methods produce a slightly different light curve.
 
 .. figure:: images/portal-101-3-8.png
     :name: portal-101-3-8
