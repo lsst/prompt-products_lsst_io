@@ -67,8 +67,8 @@ This query will return all difference-image photometry measurements for a known 
 **4. Review “Results” tab.**
 
 Results Tab from the ADQL query search are shown in Figure 3.
-The upper-right shows a coverage map with the supernova shown in a purple box.
-Users can use mouse scroll functions to zoom in. The upper-left shows a default plot of RA versus Dec.
+The upper-left shows a coverage map with the supernova shown in a purple box.
+Users can use mouse scroll functions to zoom in. The upper-right shows a default plot of RA versus Dec.
 The bottom table lists 38 ``diaSourceId`` measurements on the ``diaObjectId``.
 
 .. figure:: images/portal-101-3-3.png
