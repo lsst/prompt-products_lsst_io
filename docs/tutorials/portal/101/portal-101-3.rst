@@ -45,7 +45,7 @@ Select the "Prompt Catalogs” tab (Figure 1).
 **3. Use ADQL to retrieve light curve.**
 
 Click on "Edit ADQL" at upper right shown in Figure 1.
-Enter the following ADQL statement and click "Search" at lower left (Figure 2).
+Enter the following ADQL statement and click "Search" at lower left.
 This query will return all difference-image photometry measurements for a known supernova, ``diaObjectId`` = 171141218388934752.
 
 
