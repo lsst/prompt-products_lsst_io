@@ -116,6 +116,8 @@ Click on the “Group by:” box and select “band” to retrieve a color-coded
 
 Return to the “Prompt Catalogs” tab (Figure 7), select “Edit ADQL” in the upper right corner, enter the following ADQL query into the query box, and then click “Search” at the lower left corner.
 This query uses spatial query and a table join and retrieves measurements from the ``ppdb.DiaObject`` and ``ppdb.DiaSource`` tables.
+Applying constraints to both tables improves query efficiency by reducing the amount of data that must be searched and processed.
+This example uses spatial constraints, but other science cases may require different constraints.
 
 .. code-block:: SQL
 
@@ -123,6 +125,8 @@ This query uses spatial query and a table join and retrieves measurements from t
     FROM ppdb.DiaObject AS diao
     JOIN ppdb.DiaSource AS dias ON dias.diaObjectId = diao.diaObjectId
     WHERE CONTAINS(POINT('ICRS', diao.ra, diao.dec),
+                   CIRCLE('ICRS', 63.469749, -46.685906, 1.0/3600.0)) = 1
+    AND CONTAINS(POINT('ICRS', dias.ra, dias.dec),
                    CIRCLE('ICRS', 63.469749, -46.685906, 1.0/3600.0)) = 1
 
 
