@@ -8,11 +8,11 @@ For the Portal Aspect of the Rubin Science Platform (RSP) at data.lsst.cloud.
 
 **Data Release:** Prompt Products
 
-**Last verified to run:** 2026-12-11
+**Last verified to run:** 2026-12-14
 
 **Learning objective:** Extract and plot a light curve of a known supernova.
 
-**LSST data products:** ``ppdb.DiaForcedSource``, ``ppdb.DiaObject``, ``ppdb.DiaSource``
+**LSST data products:** ``ppdb.DiaObject``, ``ppdb.DiaSource``
 
 **Credit:** Originally developed by the Rubin Community Science team.
 Please consider acknowledging them if this tutorial is used for the preparation of journal articles, software releases, or other tutorials.
@@ -46,7 +46,7 @@ Select the "Prompt Catalogs” tab (Figure 1).
 
 Click on "Edit ADQL" at upper right shown in Figure 1.
 Enter the following ADQL statement and click "Search" at lower left (Figure 2).
-This query will return all forced photometry measurements for a known supernova, ``diaObjectId`` = 171141218388934752.
+This query will return all difference-image photometry measurements for a known supernova, ``diaObjectId`` = 171141218388934752.
 
 
 .. code-block:: SQL
