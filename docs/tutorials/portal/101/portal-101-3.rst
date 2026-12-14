@@ -114,7 +114,7 @@ Click on the “Group by:” box and select “band” to retrieve a color-coded
 
 **8. Retrieve light curve with a table JOIN ADQL query.**
 
-Return to the “Prompt Catalogs” tab (Figure 7), select “Edit ADQL” in the upper right corner, enter the following ADQL query into the query box, and then click “Search” at the lower left corner.
+To demonstrate the second method of retrieving a light curve, return to the “Prompt Catalogs” tab (Figure 7), select “Edit ADQL” in the upper right corner, enter the following ADQL query into the query box, and then click “Search” at the lower left corner.
 This query uses spatial query and a table join and retrieves measurements from the ``ppdb.DiaObject`` and ``ppdb.DiaSource`` tables.
 Applying constraints to both tables improves query efficiency by reducing the amount of data that must be searched and processed.
 This example uses spatial constraints, but other science cases may require different constraints.
